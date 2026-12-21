@@ -17,5 +17,5 @@ dependency-reduced-pom.xml
 README.html
 *.iml
 .idea
-config.bat
 node_modules
+config.bat
